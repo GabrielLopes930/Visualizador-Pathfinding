@@ -1,11 +1,8 @@
+import './SearchVisualizer.css';
 import SearchVisualizer from './SearchVisualizer';
 
 function App() {
-  return (
-    <div>
-      <SearchVisualizer />
-    </div>
-  )
+  return <SearchVisualizer />;
 }
 
 export default App;
